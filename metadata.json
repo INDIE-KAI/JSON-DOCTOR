@@ -1,0 +1,6 @@
+{
+  "name": "JSON Doctor",
+  "description": "A production-grade client-side JSON formatting, validation, repair, diagnostic, and tree inspection tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
